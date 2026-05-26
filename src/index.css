@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🌙 Smooth scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+/* 🌸 Base body styling */
+body {
+    margin: 0;
+    padding: 0;
+    background: #F7F1EB;
+    color: #3D3A36;
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* 🌙 Selection glow */
+::selection {
+    background: #F5C8D3;
+    color: white;
+}
+
+/* 🌸 Scrollbar aesthetic */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #F7F1EB;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #E3B8C4, #CFA7D3);
+    border-radius: 20px;
+}
+
+/* 🌙 Floating animation (soft drift) */
+@keyframes floating {
+    0% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-14px);
+    }
+
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+.floating {
+    animation: floating 6s ease-in-out infinite;
+}
+
+/* 🌸 Gentle fade in (soft entrance) */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in {
+    animation: fadeIn 0.9s ease-out;
+}
+
+/* 🌙 Extra: soft pulse glow (for hearts / blobs nanti) */
+@keyframes softPulse {
+
+    0%,
+    100% {
+        transform: scale(1);
+        opacity: 0.6;
+    }
+
+    50% {
+        transform: scale(1.08);
+        opacity: 1;
+    }
+}
+
+.pulse-soft {
+    animation: softPulse 4s ease-in-out infinite;
+}
